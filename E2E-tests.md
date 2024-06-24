@@ -49,7 +49,3 @@ USER_2=user2@example.com,user2_id,user2_jwt
 ## Step 3: Running the Tests
 
 Once the above steps are completed, you should be able to run MongoDB integration tests by executing any of the E2E commands specified in your `package.json`.
-
----
-
-This detailed structure should make it easy for users to follow the steps necessary to set up their environment for E2E tests.
