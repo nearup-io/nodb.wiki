@@ -8,6 +8,10 @@ First, you need to set up your `.env.test` file with the required environment va
 MONGODB_URL=
 CLERK_SECRET_KEY=
 CLERK_PUBLISHABLE_KEY=
+USER_1=
+USER_2=
+USER_3=
+USER_4=
 ```
 
 ### Important Notes:
@@ -16,7 +20,31 @@ CLERK_PUBLISHABLE_KEY=
 
 ## Step 2: Set Up Test Users
 
-You need to manually create test users in your Clerk development environment and generate JWT tokens according to your long-lived JWT tokens template. Currently, this configuration is managed in `testUsers.ts`. Creating four users should be sufficient for now.
+You need to manually create test users in your Clerk development environment and generate JWT tokens according to your long-lived JWT tokens template.
+
+_**Make sure you do this in your clerk development/testing environment!**_
+### Steps to Create Test Users:
+
+1. **Create the JWT Template**:
+   - Follow Clerk's documentation to [generate a long-lived JWT template](https://clerk.com/docs/testing/postman-or-insomnia#generate-long-lived-jwt-template).
+
+2. **Create Users**:
+   - Navigate to your Clerk dashboard: [Clerk Dashboard](https://dashboard.clerk.com/).
+   - From the left side, go to the **Users** tab.
+   - Press the **Create User** button and provide the user with any email address.
+   - Once the user is created, open the newly created user profile and add a first name and last name.
+
+3. **Generate Long-Lived JWT Token**:
+   - Impersonate the newly created user.
+   - Follow this guide to [fetch the long-lived JWT token](https://clerk.com/docs/testing/postman-or-insomnia#fetch-long-lived-token).
+   - Save the email, userId, and JWT token in this order separated by commas to your `.env.test` file, and add them to any user there.
+
+### Example Entry in `.env.test`:
+```plaintext
+USER_1=user1@example.com,user1_id,user1_jwt
+USER_2=user2@example.com,user2_id,user2_jwt
+...
+```
 
 ## Step 3: Running the Tests
 
@@ -24,4 +52,4 @@ Once the above steps are completed, you should be able to run MongoDB integratio
 
 ---
 
-This structure helps in clearly understanding the steps required and ensures the information is organized in a user-friendly manner.
+This detailed structure should make it easy for users to follow the steps necessary to set up their environment for E2E tests.
