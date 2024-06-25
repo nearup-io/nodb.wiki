@@ -1,8 +1,8 @@
 # Setting Up Your Environment for E2E Tests
 
-## Step 1: Configure the `.env.test` File
+## Step 1: Configure the `.env.mongo.test` File
 
-First, you need to set up your `.env.test` file with the required environment variables:
+First, you need to set up your `.env.mongo.test` file with the required environment variables:
 
 ```plaintext
 MONGODB_URL=
@@ -48,4 +48,4 @@ USER_2=user2@example.com,user2_id,user2_jwt
 
 ## Step 3: Running the Tests
 
-Once the above steps are completed, you should be able to run MongoDB integration tests by executing any of the E2E commands specified in your `package.json`.
+Once the above steps are completed, you should be able to run MongoDB integration tests by executing any of the E2E commands specified in your `package.json` for mongodb e2e tests.
