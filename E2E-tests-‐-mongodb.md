@@ -37,9 +37,9 @@ _**Make sure you do this in your clerk development/testing environment!**_
 3. **Generate Long-Lived JWT Token**:
    - Impersonate the newly created user.
    - Follow this guide to [fetch the long-lived JWT token](https://clerk.com/docs/testing/postman-or-insomnia#fetch-long-lived-token).
-   - Save the email, userId, and JWT token in this order separated by commas to your `.env.test` file, and add them to any user there.
+   - Save the email, userId, and JWT token in this order separated by commas to your `.env.mongo.test` file, and add them to any user there.
 
-### Example Entry in `.env.test`:
+### Example Entry in `.env.mongo.test`:
 ```plaintext
 USER_1=user1@example.com,user1_id,user1_jwt
 USER_2=user2@example.com,user2_id,user2_jwt
