@@ -25,9 +25,9 @@ bun run migrate
 
 We use Prisma as our ORM. For more information and advanced usage, refer to the [Prisma documentation](https://www.prisma.io/docs/orm).
 
-#### 5. Update Environment Variables
+#### 5. Set Environment Variables
 
-Update your `.env` file to use PostgreSQL by replacing the `MONGODB_URL` variable with the `POSTGRES_URL` variable.
+Copy .env.example to your .env file and set your variables
 
 #### 6. Start the Application
 
