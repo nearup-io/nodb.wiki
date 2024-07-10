@@ -1,10 +1,14 @@
 ### Setting Up the Application with PostgreSQL
 
-To configure your application to use PostgreSQL instead of MongoDB, follow these steps:
+To configure your application to use PostgreSQL, follow these steps:
 
 #### 1. Install PostgreSQL
 
-You need a local installation of PostgreSQL, or you can use a cloud instance. Alternatively, you can set it up using Docker. (TODO: Create a Docker Compose file and link to it here.)
+You need a local installation of PostgreSQL, or you can use a cloud instance. Alternatively, you can set it up using Docker using this command:
+```
+docker-compose -f .\docker-compose.dev.yml up postgres
+```
+If you are using docker you can skip step 2 and move on to step 3.
 
 #### 2. Install the pgvector Extension
 
