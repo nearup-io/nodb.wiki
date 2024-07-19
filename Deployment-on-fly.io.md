@@ -10,10 +10,10 @@ Follow these steps to deploy your solution to Fly.io:
    ```
 
 3. **Create PostgreSQL Database**:
-   - First, create the PostgreSQL database with the `pgvector` extension. We have provided a Docker image for this, available [here](https://hub.docker.com/repository/docker/kristian25/fly-pgvector/general).
+   - First, create the PostgreSQL database with the `pgvector` extension. We have provided a Docker image for this, available [here](https://hub.docker.com/r/nearupio/fly-pgvector).
    - Use the following command to spin up the database on Fly.io:
      ```sh
-     fly postgres create --image-ref kristian25/fly-pgvector:latest
+     fly postgres create --image-ref nearupio/fly-pgvector:latest
      ```
    - Choose machine settings according to your needs.
    - Once the command finishes and the machine starts, you will receive the credentials for your PostgreSQL database.
