@@ -25,6 +25,7 @@ Follow these steps to deploy your solution to Fly.io:
 
 4. **Deploy the Application**:
    - With the `fly.toml` file already generated, you only need to set your environment variables and deploy the app.
+   - Note: you might want to change the app name in the `fly.toml` file
    - Adjust the `fly.toml` file if your machine requirements differ from the specified minimum.
 
 5. **Set Environment Variables**:
