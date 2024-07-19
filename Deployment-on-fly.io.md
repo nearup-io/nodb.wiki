@@ -19,7 +19,7 @@ Follow these steps to deploy your solution to Fly.io:
    - Once the command finishes and the machine starts, you will receive the credentials for your PostgreSQL database.
    - Look for a connection string similar to: 
      ```sh
-     postgres://postgres:Yxx8G4cLbRhEnBj@young-dawn-8855.flycast:5432
+     postgres://postgres:password@app-name.flycast:5432
      ```
    - Since your application will be hosted on the same network, replace `.flycast` with `.internal` in the connection string.
 
