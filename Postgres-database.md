@@ -6,7 +6,7 @@ To configure your application to use PostgreSQL with pgvector, follow these step
 
 You can set it up using Docker using this command:
 ```
-docker-compose -f .\docker-compose.dev.yml up postgres
+docker-compose -f docker-compose.dev.yml up postgres
 ```
 Alternatively, you can use a local installation of PostgreSQL with pgvector, or you can use a cloud instance. 
 
