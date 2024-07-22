@@ -4,11 +4,11 @@ To configure your application to use PostgreSQL with pgvector, follow these step
 
 #### 1. Install PostgreSQL with pgvector
 
-You need a local installation of PostgreSQL with pgvector, or you can use a cloud instance. Alternatively, you can set it up using Docker using this command:
+You can set it up using Docker using this command:
 ```
 docker-compose -f .\docker-compose.dev.yml up postgres
 ```
-If you are using docker you can skip step 2 and move on to step 3.
+Alternatively, you can use a local installation of PostgreSQL with pgvector, or you can use a cloud instance. 
 
 #### 2. Run Database Migrations
 
