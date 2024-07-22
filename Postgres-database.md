@@ -12,7 +12,7 @@ If you are using docker you can skip step 2 and move on to step 3.
 
 #### 2. Run Database Migrations
 
-Once `pgvector` is installed, execute the database migrations with the following command:
+To execute the database migrations with the following command:
 ```
 bun run migrate
 ```
